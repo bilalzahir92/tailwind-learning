@@ -20,7 +20,7 @@ export default function Projects() {
 
 
   return (
-    <section className="py-24 bg-gray-950 text-white px-6">
+    <section id="projects" className="py-24 bg-gray-950 text-white px-6">
 
       <div className="max-w-6xl mx-auto">
 

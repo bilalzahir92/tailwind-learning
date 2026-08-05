@@ -29,7 +29,7 @@ export default function Skills() {
 
 
   return (
-    <section className="py-24 bg-black text-white px-6">
+    <section id="skills" className="py-24 bg-black text-white px-6">
 
       <div className="max-w-6xl mx-auto">
 

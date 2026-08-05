@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center text-center bg-gradient-to-br from-black via-gray-900 to-green-950 px-6">
+    <section id="home" className="min-h-screen flex items-center justify-center text-center bg-gradient-to-br from-black via-gray-900 to-green-950 px-6">
 
       <div className="max-w-3xl">
 
